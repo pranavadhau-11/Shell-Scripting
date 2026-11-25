@@ -27,7 +27,7 @@ Bash Scripting | Linux Automation | System Administration | File Handling | Proc
 
 📸 Screenshots
 
-Practical screenshots and command outputs are included in the respective project folders.
+Practical screenshots and commands outputs are included in the respective project folders.
 
 👨‍💻 Author
 
